@@ -12,12 +12,15 @@
 
 - [ ] As a user, I want to be able to take a picture and upload to the app.
 - [ ] As a user, I want to be able to delete my item.
+- [x] As a developer, I want to request permissions to the users location data.
+- [ ] As a user, I want to be able to comment on a gift.
+- [ ] As a user, I want to be able to thumbs up or thumbs down a gift to validate the gift.
 
 # Silver
 
 - [ ] As a user, I want to be able to log-in to my account.
+- [ ] As a developer, I want the map to populate showing the users current region.
 
 # Gold
 
 - [ ] As a developer, I want to launch my app in the App Store.
-
