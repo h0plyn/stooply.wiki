@@ -2,7 +2,7 @@ Welcome to the stooply wiki!
 
 ### Coords Shape
 
-`
+```
 {
   "coords": {
     "altitude": 0,
@@ -15,4 +15,4 @@ Welcome to the stooply wiki!
   },
   "timestamp": 1611335191606.314
 }
-`
+```
