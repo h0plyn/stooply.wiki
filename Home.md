@@ -1,18 +1,20 @@
-Welcome to the stooply wiki!
+# Welcome to the stooply wiki!
 
-### Coords Shape
+### Data Item Shape
 
 ```
 {
-  "coords": {
-    "altitude": 0,
-    "altitudeAccuracy": -1,
-    "latitude": 37.785834,
-    "accuracy": 5,
-    "longitude": -122.406417,
-    "heading": -1,
-    "speed": -1
+    latitude: 40.679728,
+    longitude: -74.014908,
+    info: {
+      imageUrl:
+        'https://pbs.twimg.com/media/EjQw1BsUwAEwj5F?format=jpg&name=4096x4096',
+      title: 'Books',
+      description: 'A box full of the classics',
+      added: '1/7/21',
+      thumbsUp: 6,
+      thumbsDown: 9,
+      comments: [],
+    },
   },
-  "timestamp": 1611335191606.314
-}
 ```
