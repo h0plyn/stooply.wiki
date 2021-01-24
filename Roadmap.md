@@ -8,7 +8,7 @@
 
 # Bronze
 
-- [ ] As a user, I want to be able to thumbs up or thumbs down a gift to validate the gift.
+- [x] As a user, I want to be able to thumbs up or thumbs down a gift to validate the gift.
 - [ ] As a user, I want to be able to take a picture and upload to the app.
 - [ ] As a user, I want a good UI/UX experience.
 
